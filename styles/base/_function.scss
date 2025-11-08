@@ -1,0 +1,19 @@
+@function pow($number, $exponent) {
+    $result: 1;
+    // @if $exponent <= 1 {
+    //     @error "exponent <= 1";
+    // }
+
+    @for $i from 1 through $exponent {
+        $result: $result * $number
+    }
+
+    @return $result;
+}
+
+@function randomColor() {
+    $r: random(255);
+    $g: random(255);
+    $b: random(255);   
+    @return rgb($r, $g, $b)
+}

@@ -1,0 +1,12 @@
+<header>
+    <a href="/">
+       <h1>RoboOLX</h1> 
+    </a>
+    <% if (new Date().getHours() < 12) { %>
+        Good Morning
+    <% } else if (new Date().getHours() < 18) { %>
+        Good Afternoon
+    <% } else { %>
+        Good Evening
+    <% } %>
+</header>

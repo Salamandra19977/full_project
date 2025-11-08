@@ -1,0 +1,25 @@
+.modal {
+    display: none;
+    width: fit-content;
+    height: fit-content;
+    background-color: $color-flamingo-300;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    & .modal-content {
+        padding: 2rem;
+        & #add-ad-form {
+            display: flex;
+            flex-direction: column;
+            & .add-button {
+                background-color: $color-flamingo;
+                color: #fff;
+                &:hover {
+                    background-color: #000;
+                }
+            }
+        }
+    }
+}
+

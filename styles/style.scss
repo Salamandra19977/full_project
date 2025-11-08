@@ -1,0 +1,63 @@
+@use "./base/test" as *;
+@use "./base/mixins" as *;
+@use "./base/function" as f;
+@import "./base/clearDefault.scss";
+@import "./base/colors.scss";
+@import "./components/modal";
+@import "./components/header.scss";
+
+@debug f.pow(5, 1);
+
+%flex-colum-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+body {
+    background: f.randomColor();
+}
+
+.item-#{$name} {
+    background: f.randomColor();
+}
+
+footer {
+    @extend %template;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.wrapper {
+    height: 70vh;
+    @extend %flex-colum-center;
+
+    & a {
+        text-decoration: none;
+        color: #000;
+    }
+}
+
+#add {
+    @include set_size(100px, 100px);
+    @include set_shadow();
+    border-radius: 50%;
+    background-color: $color-flamingo-700;
+    border: none;
+    color: #fff;
+    position: fixed;
+    bottom: 7rem;
+    right: 3rem;
+    z-index: 999;
+}
+
+.ad {
+    @extend %flex-colum-center;
+    padding: 1rem;
+    margin: 1rem;
+
+    & img {
+        @include set_size(200px, 100%);
+    }
+}

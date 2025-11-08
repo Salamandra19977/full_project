@@ -1,0 +1,19 @@
+%template {
+    background-color: $color-flamingo-700;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    align-items: center;
+    color: #fff;
+    height: 10vh;
+}
+
+header {
+    @extend %template;
+    position: sticky;
+    top: 0;
+    & a {
+        color: #fff;
+        text-decoration: none;
+    }
+}
